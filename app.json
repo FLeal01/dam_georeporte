@@ -1,25 +1,41 @@
 {
   "expo": {
-    "name": "georeporte",
+    "name": "GeoReporte",
     "slug": "georeporte",
-    "version": "1.0.0",
+    "scheme": "georeporte",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
+      "package": "cl.georeporte.app"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "ios": {
+      "bundleIdentifier": "cl.georeporte.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "backgroundColor": "#1D4ED8",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Usamos la cámara para adjuntar una foto a tu reporte.",
+          "photosPermission": "GeoReporte usa tus fotos como evidencia."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Usamos tu ubicación para situar el reporte."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ]
   }
 }
