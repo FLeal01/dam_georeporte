@@ -1,3 +1,4 @@
+<img width="2455" height="1651" alt="Logotipo_IPSS" src="https://github.com/user-attachments/assets/c5f41609-1ac3-46ba-9de2-a6cb7eea59aa" />
 # GeoReporte
 
 Aplicación móvil para que vecinos registren incidencias urbanas (baches, luminarias apagadas, microbasurales, señalética dañada, fugas de agua u otras) con **foto y ubicación GPS**, y para que el **municipio** las gestione: revise todos los reportes, cambie su estado y justifique los casos que no le corresponden.
@@ -441,7 +442,18 @@ Son cuentas de prueba creadas para esta evaluación. El proyecto de Supabase se 
 
 
 **Ejecución en dispositivo y emulador**
--Captura en iPhone (Expo Go):Registro, inicio de sesión, lista, creación con foto y GPS, detalle con dirección y clima.  [**Registro:**<img width="739" height="1600" alt="registro" src="https://github.com/user-attachments/assets/ef41ed6a-153a-4838-9f0d-4bacd21198bc" /> **Inicio sesión:** **Lista:**<img width="739" height="1600" alt="home" src="https://github.com/user-attachments/assets/8064b25a-1a27-4cd7-8f03-f7da7cc08a13" /> **Menú**<img width="739" height="1600" alt="menú" src="https://github.com/user-attachments/assets/948d07be-1d2f-407e-b98b-41da8cb8c2ae" /> **Nuevo reporte:**<img width="739" height="1600" alt="nuevo_reporte" src="https://github.com/user-attachments/assets/1f97fb72-9749-4769-b834-70e1de3e60ec" /> **Permisos:** <img width="739" height="1600" alt="permiso_cam" src="https://github.com/user-attachments/assets/a62d3990-f5e5-446a-af61-5e6c3b59f85e" />
+-Captura en iPhone (Expo Go):
+[**Registro:**<img width="739" height="1600" alt="registro" src="https://github.com/user-attachments/assets/ef41ed6a-153a-4838-9f0d-4bacd21198bc" /> 
+---
+**Inicio sesión:** <img width="739" height="1600" alt="iniciosesion" src="https://github.com/user-attachments/assets/6739cfc0-d287-4dd9-964f-c3e3fff28ccf" />
+---
+**Lista:**<img width="739" height="1600" alt="home" src="https://github.com/user-attachments/assets/8064b25a-1a27-4cd7-8f03-f7da7cc08a13" /> 
+---
+**Menú**<img width="739" height="1600" alt="menú" src="https://github.com/user-attachments/assets/948d07be-1d2f-407e-b98b-41da8cb8c2ae" />
+---
+**Nuevo reporte:**<img width="739" height="1600" alt="nuevo_reporte" src="https://github.com/user-attachments/assets/1f97fb72-9749-4769-b834-70e1de3e60ec" /> 
+---
+**Permisos:** <img width="739" height="1600" alt="permiso_cam" src="https://github.com/user-attachments/assets/a62d3990-f5e5-446a-af61-5e6c3b59f85e" />
 <img width="739" height="1600" alt="permiso_ubicacion" src="https://github.com/user-attachments/assets/ea640916-bbbb-45cd-80fb-5f3f917b05d8" /> <img width="739" height="1600" alt="reporte_por_guardar" src="https://github.com/user-attachments/assets/263e62b3-769c-49fa-a311-65a5d981ae89" />
 <img width="739" height="1600" alt="reporte_guardado" src="https://github.com/user-attachments/assets/0643aac0-6c1b-4919-8095-49b8e13dff51" /> **Editar reporte:**<img width="739" height="1600" alt="edit" src="https://github.com/user-attachments/assets/46d6071a-68bb-4a1c-986f-dd11c7216ac7" />
 <img width="739" height="1600" alt="edit1_cambio_de_foto" src="https://github.com/user-attachments/assets/d8dcb49b-1f05-42b5-a4f1-b5b0f8c2e158" />
@@ -449,17 +461,29 @@ Son cuentas de prueba creadas para esta evaluación. El proyecto de Supabase se 
 ] 
 
 
-- Captura en emulador Android con Rol Municipal: [**Lista de reportes (Inicio):** <img width="478" height="869" alt="emul_lista" src="https://github.com/user-attachments/assets/efea681f-86b4-4ee9-9697-1c09ad1c230f" /> 
+- Captura en emulador Android con Rol Municipal: [
+---
+**Lista de reportes (Inicio):** <img width="478" height="869" alt="emul_lista" src="https://github.com/user-attachments/assets/efea681f-86b4-4ee9-9697-1c09ad1c230f" />
+---
 **Menú:**  <img width="481" height="875" alt="emul_iniciosesion" src="https://github.com/user-attachments/assets/031cb530-43ff-4d3c-af69-ffadb1ee3af1" />
-**Actualización de estado** <img width="477" height="869" alt="emul_edit_estado" src="https://github.com/user-attachments/assets/acc77a1e-e0dc-4acd-bc58-11a44d497d5b" />**Detalle reporte:** <img width="467" height="867" alt="emul_detalle_reporte" src="https://github.com/user-attachments/assets/24f26bb7-7b47-4801-8eed-bd38f015e5b9" /> **Lista actualizada:** <img width="478" height="874" alt="emul_lista_actualizada" src="https://github.com/user-attachments/assets/73783bfc-5cce-4e22-8d01-cd28f466c1b9" /> **Eliminación de un reporte (Sólo se pueden eliminar los reportes con estado "Resuelto"** <img width="461" height="871" alt="emul_eliminar" src="https://github.com/user-attachments/assets/c8ba102a-0bec-4d75-b117-043188d88c6e" />) **Filtros:** <img width="488" height="878" alt="emul_filtro por categoria" src="https://github.com/user-attachments/assets/465217dd-5d3d-4a58-9a5f-ac9ca8f66a03" />
+---
+**Actualización de estado** <img width="477" height="869" alt="emul_edit_estado" src="https://github.com/user-attachments/assets/acc77a1e-e0dc-4acd-bc58-11a44d497d5b" />
+---
+**Detalle reporte:** <img width="467" height="867" alt="emul_detalle_reporte" src="https://github.com/user-attachments/assets/24f26bb7-7b47-4801-8eed-bd38f015e5b9" /> 
+---
+**Lista actualizada:** <img width="478" height="874" alt="emul_lista_actualizada" src="https://github.com/user-attachments/assets/73783bfc-5cce-4e22-8d01-cd28f466c1b9" /> 
+---
+**Eliminación de un reporte (Sólo se pueden eliminar los reportes con estado "Resuelto"** <img width="461" height="871" alt="emul_eliminar" src="https://github.com/user-attachments/assets/c8ba102a-0bec-4d75-b117-043188d88c6e" />) 
+---
+**Filtros:** <img width="488" height="878" alt="emul_filtro por categoria" src="https://github.com/user-attachments/assets/465217dd-5d3d-4a58-9a5f-ac9ca8f66a03" />
 <img width="478" height="873" alt="emul_filtro_pendiente" src="https://github.com/user-attachments/assets/3fdaac42-664e-4bbe-a5ac-d69a12562789" />] 
-
+---
 - Captura del modo sin conexión: reporte "Pendiente de envío" y luego sincronizado.[<img width="739" height="1600" alt="reporte_creado_sin_conexion" src="https://github.com/user-attachments/assets/5f77edcd-c13f-4968-b95f-fbb1f20e27d2" /> ]
-
+---
 - Captura del panel Network (tecla `j`) con la latencia y los reintentos. [<img width="1406" height="525" alt="j2" src="https://github.com/user-attachments/assets/7cb9569b-9b30-4dca-8081-43efed04a826" />]
-
+---
 - Captura de `npm test`: **96 pruebas aprobadas**.[<img width="542" height="342" alt="test" src="https://github.com/user-attachments/assets/4e1541d8-fe31-4776-a78e-17a630cb546c" />] 
-
+---
 **Accesibilidad**
 
 | Prueba | Plataforma |
